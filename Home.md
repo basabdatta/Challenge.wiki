@@ -1,1 +1,1 @@
-![img](C:\Users\Basabdatta\Desktop\img.fig)
+![img.fig](C:\Users\Basabdatta\Desktop\img.fig)
