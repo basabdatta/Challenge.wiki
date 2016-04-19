@@ -1,1 +1,1 @@
-![img.fig](C:\Users\Basabdatta\Desktop\img.fig)
+![presentation1.pptx](C:\Users\Basabdatta\Desktop\presentation1.pptx)
